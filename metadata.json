@@ -1,0 +1,6 @@
+{
+  "name": "School Complaint Portal",
+  "description": "A comprehensive institutional portal to report, track, review, and resolve campus maintenance and facility issues in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .shadow-level-1 {
+    box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.06);
+  }
+  .shadow-level-2 {
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.12);
+  }
+  .bg-pattern {
+    background-image: radial-gradient(#dfe3e8 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #c1c6d6;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background-color: #727785;
+}
